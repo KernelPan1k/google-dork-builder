@@ -10,3 +10,5 @@
 - Pack: zip -r -FS ../../google-dork-builder.zip * --exclude .git
 
 - thanks to gitmylo for the kind contribution
+
+mozilla-site-verification=1b3d2eeebe944bd3ad1b4d3e9297df65
